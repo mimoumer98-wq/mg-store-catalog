@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "MG Store",
-  "catalogRevision": "2026-11-25-1",
+  "catalogRevision": "2026-11-30-1",
   "apps": [
     {
       "id": "mg-store",
@@ -605,6 +605,21 @@
       "minAndroid": 16,
       "category": "Jeux",
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.rovio.angrybirds.freetime.png"
+    },
+    {
+      "id": "com-coolray-tasks",
+      "name": "Gestionnaire des tâches",
+      "packageName": "com.coolray.tasks",
+      "versionName": "2.0",
+      "versionCode": 3,
+      "description": "Applications ouvertes, mémoire libre, fermeture en un geste — aux couleurs de votre thème Coolray.",
+      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/Coolray-Taches-v2.0.apk",
+      "sha256": "a8a6480318d7ff290b216c6031acbff5b57b732988c73a0a19f01085e4059149",
+      "sizeBytes": 41663,
+      "minAndroid": 28,
+      "category": "Outils",
+      "featured": false,
+      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.coolray.tasks.png"
     }
   ]
 }
