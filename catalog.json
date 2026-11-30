@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "MG Store",
-  "catalogRevision": "2026-11-30-3",
+  "catalogRevision": "2026-11-30-4",
   "apps": [
     {
       "id": "mg-store",
@@ -22,12 +22,12 @@
       "id": "organic-maps",
       "name": "Organic Maps",
       "packageName": "app.organicmaps",
-      "versionName": "2024.07.08-3-Google",
-      "versionCode": 24070803,
+      "versionName": "2026.11.11-39-FDroid",
+      "versionCode": 26111139,
       "description": "Navigation GPS hors ligne avec cartes détaillées.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/organic-maps.apk",
-      "sha256": "26cec8ad372ae95d24bc53796c7d01299da5116f98e98ac701349389a85b949f",
-      "sizeBytes": 114609865,
+      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/organic-maps-2026.11.11-fdroid.apk",
+      "sha256": "c94a9125f90419002911f9b8204fbea57f19c961d8199f47cd2ebf033ae6583d",
+      "sizeBytes": 65658285,
       "minAndroid": 21,
       "category": "Navigation",
       "featured": true,
