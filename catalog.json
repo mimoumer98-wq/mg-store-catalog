@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "MG Store",
-  "catalogRevision": "2026-11-30-2",
+  "catalogRevision": "2026-11-30-3",
   "apps": [
     {
       "id": "mg-store",
@@ -32,35 +32,6 @@
       "category": "Navigation",
       "featured": true,
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/app.organicmaps.png"
-    },
-    {
-      "id": "freetube",
-      "name": "FreeTube",
-      "packageName": "freetube.com",
-      "versionName": "2.0.5",
-      "versionCode": 16,
-      "description": "Lecteur vidéo léger pour accéder à YouTube.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/freetube-2.0.5.apk",
-      "sha256": "d1fa3b1c5e5bc788fc8c2aeccc6915b03d209b3bb55da36aefa7944918a123c4",
-      "sizeBytes": 4116395,
-      "minAndroid": 15,
-      "category": "Multimédia",
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/freetube.com.png"
-    },
-    {
-      "id": "smarttube",
-      "name": "SmartTube",
-      "packageName": "org.smarttube.stable",
-      "versionName": "32.10",
-      "versionCode": 2400,
-      "description": "Lecteur YouTube optimisé pour les grands écrans.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/SmartTube_stable_32.10_universal.apk",
-      "sha256": "48044b306ded06cab939e81ad53be76a9c7b44c82a29c8bcaac8c2d8687b1579",
-      "sizeBytes": 34877552,
-      "minAndroid": 17,
-      "category": "Multimédia",
-      "featured": true,
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/org.smarttube.stable.png"
     },
     {
       "id": "vlc",
@@ -118,35 +89,6 @@
       "category": "Auto",
       "featured": false,
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.shihab.diplay.png"
-    },
-    {
-      "id": "com-coolray-mapoverlay",
-      "name": "Coolray Mini Carte",
-      "packageName": "com.coolray.mapoverlay",
-      "versionName": "1.4R-modern-icon-cache-test",
-      "versionCode": 17,
-      "description": "Mini-carte en superposition.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/Coolray-Mini-Carte-v1.4R.apk",
-      "sha256": "ec2f91574a3987e7444831616bb4d3e3186ed5f087d4aa11a2a49862199d2e31",
-      "sizeBytes": 34693,
-      "minAndroid": 21,
-      "category": "Navigation",
-      "featured": false
-    },
-    {
-      "id": "com-coolray-morphius-hu",
-      "name": "Morphius",
-      "packageName": "com.coolray.morphius.hu",
-      "versionName": "0.3.66-beta",
-      "versionCode": 86,
-      "description": "Outil tête d'unité pour Coolray.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/Morphius-HU.apk",
-      "sha256": "242961c9ad74b94831fc958d8fcbc87d10c7336da7cee586aef6d5170cbc3196",
-      "sizeBytes": 306408,
-      "minAndroid": 21,
-      "category": "Auto",
-      "featured": false,
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.coolray.morphius.hu.png"
     },
     {
       "id": "com-glide-cam",
@@ -253,20 +195,6 @@
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/gb.xxy.hr.png"
     },
     {
-      "id": "chrome",
-      "name": "Chrome",
-      "packageName": "com.android.chrome",
-      "versionName": "138.0.7204.179",
-      "versionCode": 720417920,
-      "description": "Navigateur web Chrome pour Android.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/chrome-138.apk",
-      "sha256": "3d9414001b3e2555831cd014df2c9ae5a6eab10190c4cffce7ecaad3c0f53f23",
-      "sizeBytes": 160143409,
-      "minAndroid": 26,
-      "category": "Outils",
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.android.chrome.png"
-    },
-    {
       "id": "ayah",
       "name": "Ayah",
       "packageName": "com.ayah",
@@ -293,20 +221,6 @@
       "minAndroid": 14,
       "category": "Multimédia",
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.hexputilities.youtubelite.png"
-    },
-    {
-      "id": "volume-booster",
-      "name": "Volume Booster",
-      "packageName": "com.soundamplifier.musicbooster.volumebooster",
-      "versionName": "8.7",
-      "versionCode": 78,
-      "description": "Amplification et réglage du volume audio.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/volume-booster-8.7.apk",
-      "sha256": "62917bcd1cf35835b062b0737918c771a157b012f05bdb21405143302e6293ff",
-      "sizeBytes": 19018247,
-      "minAndroid": 21,
-      "category": "Audio",
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.soundamplifier.musicbooster.volumebooster.png"
     },
     {
       "id": "algerian-radio",
@@ -379,21 +293,6 @@
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.mbm_soft.irontvmax.png"
     },
     {
-      "id": "maps",
-      "name": "Google Maps",
-      "packageName": "com.google.android.apps.maps",
-      "versionName": "11.1.3",
-      "versionCode": 1066214896,
-      "description": "Cartes, recherche de lieux et navigation Google Maps.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/maps-11.1.3.apk",
-      "sha256": "fa1734e97015ee186d69faec80ca0925204f3547d5177960c0f9444b52917148",
-      "sizeBytes": 99941249,
-      "minAndroid": 23,
-      "category": "Navigation",
-      "featured": true,
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.google.android.apps.maps.png"
-    },
-    {
       "id": "neo-4k-pro",
       "name": "Neo 4K Pro",
       "packageName": "com.shadeed.neo4kpro",
@@ -449,20 +348,6 @@
       "minAndroid": 28,
       "category": "Audio",
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.ilv.vradio.png"
-    },
-    {
-      "id": "yacine-tv",
-      "name": "Yacine TV Gold",
-      "packageName": "ver3.ycntivi.gold",
-      "versionName": "3.5",
-      "versionCode": 2147483647,
-      "description": "Télévision et chaînes sportives en ligne.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/yacine-tv-gold-3.5.apk",
-      "sha256": "bb9c15aef72fdc05741abae9638f08c5f668e476e6746bd51ccc5440bb31cbc0",
-      "sizeBytes": 10304337,
-      "minAndroid": 21,
-      "category": "Multimédia",
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/ver3.ycntivi.gold.png"
     },
     {
       "id": "youtube",
