@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "MG Store",
-  "catalogRevision": "2026-11-30-1",
+  "catalogRevision": "2026-11-30-2",
   "apps": [
     {
       "id": "mg-store",
@@ -105,21 +105,6 @@
       "category": "Outils"
     },
     {
-      "id": "black-screen",
-      "name": "Black Screen",
-      "packageName": "io.japp.blackscreen",
-      "versionName": "1.8.5",
-      "versionCode": 73,
-      "description": "Écran noir rapide pour réduire la luminosité ou masquer l'affichage.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/Black_Screen_universal.apk",
-      "sha256": "c8b86eb84a9a98c93da4525d659760a0c1783a09aff0d170840359eaa46b40c8",
-      "sizeBytes": 7113047,
-      "minAndroid": 21,
-      "category": "Outils",
-      "featured": false,
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/io.japp.blackscreen.png"
-    },
-    {
       "id": "com-shihab-diplay",
       "name": "DiPlay",
       "packageName": "com.shihab.diplay",
@@ -133,20 +118,6 @@
       "category": "Auto",
       "featured": false,
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.shihab.diplay.png"
-    },
-    {
-      "id": "fr-coolray-button",
-      "name": "Bouton Coolray",
-      "packageName": "fr.coolray.button",
-      "versionName": "0.15-test",
-      "versionCode": 15,
-      "description": "Personnalisation des boutons du véhicule.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/Bouton-Coolray-0.15-test.apk",
-      "sha256": "44b67f40a6ec51a90911b02610d631e0907033f030f92992d779be5a4d11507e",
-      "sizeBytes": 1770428,
-      "minAndroid": 21,
-      "category": "Auto",
-      "featured": false
     },
     {
       "id": "com-coolray-mapoverlay",
