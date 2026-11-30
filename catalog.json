@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "MG Store",
-  "catalogRevision": "2026-11-30-4",
+  "catalogRevision": "2026-11-30-5",
   "apps": [
     {
       "id": "mg-store",
@@ -178,21 +178,6 @@
       "category": "Auto",
       "featured": false,
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.andrerinas.headunitrevived.png"
-    },
-    {
-      "id": "headunit-reloaded",
-      "name": "Headunit Reloaded",
-      "packageName": "gb.xxy.hr",
-      "versionName": "Headunit Reloaded V7.2.1",
-      "versionCode": 721,
-      "description": "Récepteur Android Auto pour utiliser le téléphone sur l’écran du véhicule.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/headunit-reloaded-7.2.1.apk",
-      "sha256": "dbf70927c5171abb84e73ba0605b0a1d541be718a040e1054ce64f0229079540",
-      "sizeBytes": 42958568,
-      "minAndroid": 16,
-      "category": "Auto",
-      "featured": true,
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/gb.xxy.hr.png"
     },
     {
       "id": "ayah",
