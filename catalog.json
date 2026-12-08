@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "MG Store",
-  "catalogRevision": "2026-12-08-1",
+  "catalogRevision": "2026-12-08-2",
   "apps": [
     {
       "id": "mg-store",
@@ -149,20 +149,6 @@
       "category": "Outils",
       "featured": false,
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.dmkcv.stagelight.webp"
-    },
-    {
-      "id": "com-coolray-holcal",
-      "name": "Calendrier",
-      "packageName": "com.coolray.holcal",
-      "versionName": "1.0",
-      "versionCode": 1,
-      "description": "Calendrier des jours fériés.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/calendrier-fr.apk",
-      "sha256": "f4da2e67fb003a436c40d6642e59d89fb9d474b6d1ce98a0b6567702d2459b07",
-      "sizeBytes": 25277,
-      "minAndroid": 21,
-      "category": "Outils",
-      "featured": false
     },
     {
       "id": "com-andrerinas-headunitrevived",
