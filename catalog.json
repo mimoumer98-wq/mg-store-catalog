@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "MG Store",
-  "catalogRevision": "2026-12-27-2",
+  "catalogRevision": "2026-12-27-3",
   "apps": [
     {
       "id": "mg-store",
@@ -206,20 +206,6 @@
       "minAndroid": 19,
       "category": "Audio",
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/dz.radioalgerie.algerian_radio.png"
-    },
-    {
-      "id": "file-manager-plus",
-      "name": "File Manager +",
-      "packageName": "com.alphainventor.filemanager",
-      "versionName": "3.6.3",
-      "versionCode": 2103063,
-      "description": "Gestionnaire de fichiers complet et facile à utiliser.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/file-manager-plus-3.6.3.apk",
-      "sha256": "3b5ab6c5a9467988ae7377934aeeae4df8d9d82fdee2c8f13d5d22ac8f0e2b28",
-      "sizeBytes": 9844718,
-      "minAndroid": 21,
-      "category": "Outils",
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.alphainventor.filemanager.png"
     },
     {
       "id": "gps-navigation",
@@ -461,6 +447,34 @@
       "minAndroid": 24,
       "category": "Multimedia",
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/drama.live15.png"
+    },
+    {
+      "id": "headunit-reloaded",
+      "name": "Android Auto (Headunit Reloaded)",
+      "packageName": "gb.xxy.hr",
+      "versionName": "7.2.1",
+      "versionCode": 721,
+      "description": "Android Auto sur l ecran de la voiture, par cable ou sans fil.",
+      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/headunit-reloaded-7.2.1.apk",
+      "sha256": "dbf70927c5171abb84e73ba0605b0a1d541be718a040e1054ce64f0229079540",
+      "sizeBytes": 42958568,
+      "minAndroid": 16,
+      "category": "Outils",
+      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/gb.xxy.hr.png"
+    },
+    {
+      "id": "file-manager-plus",
+      "name": "File Manager +",
+      "packageName": "com.alphainventor.filemanager",
+      "versionName": "3.6.3",
+      "versionCode": 2103063,
+      "description": "Gestionnaire de fichiers : cle USB, telechargements, archives.",
+      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/file-manager-plus-3.6.3.apk",
+      "sha256": "3b5ab6c5a9467988ae7377934aeeae4df8d9d82fdee2c8f13d5d22ac8f0e2b28",
+      "sizeBytes": 9844718,
+      "minAndroid": 21,
+      "category": "Outils",
+      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.alphainventor.filemanager.png"
     }
   ]
 }
