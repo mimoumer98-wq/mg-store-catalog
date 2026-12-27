@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "MG Store",
-  "catalogRevision": "2026-12-08-2",
+  "catalogRevision": "2026-12-27-1",
   "apps": [
     {
       "id": "mg-store",
@@ -124,12 +124,12 @@
       "id": "com-dmkcv-sunray",
       "name": "Sunray Toolkit",
       "packageName": "com.dmkcv.sunray",
-      "versionName": "1.4.4",
-      "versionCode": 124,
+      "versionName": "1.4.7",
+      "versionCode": 127,
       "description": "Boîte à outils pour l'autoradio.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/sunray-release-1.4.4-124.apk",
-      "sha256": "1f5d7f48d1a446df80805b6975ecd3cd07a39f209e6c5236951f5229448d7c45",
-      "sizeBytes": 8152068,
+      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/sunray-release-1.4.7-127.apk",
+      "sha256": "848e496d357526a801cddf8370e63923cd5c1facdc7e1fe9091490774f8ceaee",
+      "sizeBytes": 8397511,
       "minAndroid": 28,
       "category": "Outils",
       "featured": false,
@@ -406,20 +406,6 @@
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/org.mozilla.firefox.webp"
     },
     {
-      "id": "drama-live",
-      "name": "Drama Live",
-      "packageName": "com.livedrama.app",
-      "versionName": "25",
-      "versionCode": 2147483647,
-      "description": "Drama Live v25, mis à jour pour le divertissement sur l’écran du Coolray.",
-      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/Drama_Live_v25.00_By_play8store.apk",
-      "sha256": "dfde4d5a794550f20c530c7f7bfba4e2b83517ffa93b7bc785c3a5be62b6a53f",
-      "sizeBytes": 16420153,
-      "minAndroid": 16,
-      "category": "Multimédia",
-      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.livedrama.app.png"
-    },
-    {
       "id": "angry-birds",
       "name": "Angry Birds",
       "packageName": "com.rovio.angrybirds.freetime",
@@ -447,6 +433,34 @@
       "category": "Outils",
       "featured": false,
       "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/com.coolray.tasks.png"
+    },
+    {
+      "id": "yacine-tv",
+      "name": "Yacine TV",
+      "packageName": "ver3.ycntivi.off",
+      "versionName": "3.4",
+      "versionCode": 12,
+      "description": "Television et chaines sportives en ligne.",
+      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/Yacine_TV_Black.apk",
+      "sha256": "cb38fd00846c38a07c7bca3e581963674b09c4e0a5a005f71935783faef1c78b",
+      "sizeBytes": 11506746,
+      "minAndroid": 21,
+      "category": "Multimedia",
+      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/ver3.ycntivi.off.png"
+    },
+    {
+      "id": "drama-live",
+      "name": "Drama Live 2027",
+      "packageName": "drama.live15",
+      "versionName": "9.8",
+      "versionCode": 3,
+      "description": "Chaines et series en direct.",
+      "apkUrl": "https://github.com/mimoumer98-wq/mg-store-catalog/releases/download/apps-v1/Drama-live2027.apk",
+      "sha256": "1a0666651205682a600272a48c8a3f4f97120f66c4d88f8bff67cdf10ad4b469",
+      "sizeBytes": 39044474,
+      "minAndroid": 24,
+      "category": "Multimedia",
+      "iconUrl": "https://mimoumer98-wq.github.io/mg-store-catalog/icons/drama.live15.png"
     }
   ]
 }
